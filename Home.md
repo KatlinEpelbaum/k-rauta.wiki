@@ -117,6 +117,25 @@ Under the top of it
 
 ## Footer
 
+# Login / Register
+
+## Header
+
+## Login
+* Options (Mobile-ID, Smart-ID, google, etc)
+
+## Register
+* Options (Mobile-ID, Smart-ID, google, etc)
+
+## With e-mail
+* Name
+* Last name
+* E-mail
+* Password
+* Privacy policy
+
+## Footer
+
 
 
 
