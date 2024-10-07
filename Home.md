@@ -4,7 +4,7 @@
 
 ## Top of the page
 
-* Info about the online store
+* Info about the online store 
 * Different payment methods
 * Info about delivery
 * Return policy
@@ -19,19 +19,67 @@
 * Langauge options
 
 ## Under the top
-### Registering or logging in
-### Searching
-### Option to see what they have added to their cart
-### Liked products
-### Product options (Garden, household appliances etc)
-### Special offers
-### Loyalty program (sign up)
-### Home owners loyalty program (sign up)
-### Services
-### Furniture
-### Catalogs
-### Idea to solution
-### Stores they work with
+
+* Registering or logging in
+* Searching feature
+* Option to see what the user has added to their cart
+* Liked products
+* Company logo
+
+## On the left side
+
+* Product options (Garden, household appliances etc. When you scroll down it follows you)
+
+## The middle of the page
+
+* Special offers
+* Loyalty program (sign up)
+* Home owners loyalty program (sign up)
+* Services
+* Furniture
+* Catalogs
+* Idea to solution
+* Stores they work with
+* Adds/Offers
+* Furtniture, outlet, household appliances
+* Different companies they work with
+
+## Offers made for you
+
+* Different products
+
+## Gardening
+
+* Gardening categories
+* Gardening products
+
+## Household appliances
+
+* Household appliances categories
+* Household appliances
+
+## This but for every category
+
+## Info
+
+* Delivery 
+* Warranty and return
+* Various payment methods
+* Customer service
+
+## Bottom of the page
+
+* Product groups
+* Online store information
+* About the company
+* Socialmedia info
+* App promotion
+
+# Online store info page
+
+
+
+
 
 
 
