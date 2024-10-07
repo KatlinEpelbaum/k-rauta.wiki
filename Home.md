@@ -2,7 +2,7 @@
 
 # On the opening page
 
-## Top of the page
+# Header
 
 * Info about the online store 
 * Different payment methods
@@ -18,7 +18,7 @@
 * Contact info
 * Langauge options
 
-## Under the top
+Under the top of it
 
 * Registering or logging in
 * Searching feature
@@ -67,7 +67,7 @@
 * Various payment methods
 * Customer service
 
-## Bottom of the page
+## Footer
 
 * Product groups
 * Online store information
@@ -77,7 +77,45 @@
 
 # Online store info page
 
+* Categories follows you to it
+* On the left it has information titles
+* In the middle information itself
 
+# Product
+
+## Header
+
+## Product itself
+
+* Images of the product
+* Title
+* Product code
+* Price with and without the loyalty program
+* Disclaimer about the price
+
+## Adding product to the cart
+
+* Option to choose how much of it
+* Price
+* Like the product
+* Option to compare
+* Info about shipping
+* Info about the product
+
+## Similar products
+
+* Multiple smiliar products
+* Image
+* Price
+* Title
+
+## What other customers are interested in
+
+* Image
+* Price
+* Title
+
+## Footer
 
 
 
