@@ -122,12 +122,15 @@ Under the top of it
 ## Header
 
 ## Login
+
 * Options (Mobile-ID, Smart-ID, google, etc)
 
 ## Register
+
 * Options (Mobile-ID, Smart-ID, google, etc)
 
 ## With e-mail
+
 * Name
 * Last name
 * E-mail
@@ -135,6 +138,40 @@ Under the top of it
 * Privacy policy
 
 ## Footer
+
+# One category
+
+## Header
+
+## Category info
+
+* Category categories
+* On sale items
+
+## Category name
+
+* Category categories with images
+* On sale items
+* Related categories
+* Ideas and advice
+
+## Popular products
+
+* Image
+* Price
+* Title
+
+## New products
+
+* Image
+* Price
+* Title
+
+## Footer
+
+
+
+
 
 
 
