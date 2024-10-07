@@ -194,6 +194,19 @@ Under the top of it
 
 # Categories categories products
 
+## On the left
+
+* Categories info
+* Shipping speed
+* Delivery info
+* Show products (options)
+* Price
+* Different products
+* Brands
+* How much of it
+
+
+
 * Products are in a row of 4
 
 ## One product
