@@ -169,10 +169,51 @@ Under the top of it
 
 ## Footer
 
+# Categories categories
 
+* Category categories
+* On sale
 
+* Category categories with images
+* On sale items
+* Ideas and advice
 
+## Popular products
 
+* Image
+* Price
+* Title
+
+## New products
+
+* Image
+* Price
+* Title
+
+## Footer
+
+# Categories categories products
+
+* Products are in a row of 4
+
+## One product
+
+* Image
+* Price
+* Title
+* Info
+* While hovering over you can add to cart
+* Shipping info
+
+## You may be interested in
+
+* Image
+* Price
+* Title
+
+## Longer info of the category
+
+## Footer
 
 
 
